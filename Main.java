@@ -1,3 +1,4 @@
+// Git practice
 public class Main {
     static String greet(String name) {
         return "Hello, " + name;
