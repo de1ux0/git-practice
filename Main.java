@@ -4,6 +4,6 @@ public class Main {
         return "Hello, " + name;
     }
     public static void main(String[] args) {
-        System.out.println("Hello, team");
+        System.out.println("Hello, world");
     }
 }// Updated on main
